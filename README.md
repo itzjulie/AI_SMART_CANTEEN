@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Smart Mess & Canteen Management System
 
 A complete full-stack smart mess platform for reducing queues, preventing overcrowding, forecasting food demand, lowering waste, personalizing meals, and rewarding healthy zero-waste behavior.
@@ -124,3 +125,6 @@ ALLOWED_ORIGINS=http://localhost:5173
 - FastAPI backend: modular routers, Firebase auth middleware, Firestore booking persistence, analytics services, ML architecture.
 
 See `API.md` and `DEPLOYMENT.md` for endpoint and deployment details.
+=======
+# AI_SMART_CANTEEN
+>>>>>>> b7bc22147f813016550477c0b2a699c773014370
